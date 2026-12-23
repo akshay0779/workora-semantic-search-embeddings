@@ -1,0 +1,86 @@
+[
+  {
+    "query_id": "Q-01",
+    "query": "My phone app codes stopped working and I am locked out of login",
+    "expected_id": "KB-01",
+    "query_type": "synonym_gap",
+    "notes": "Uses 'phone app codes' / 'locked out' instead of '2FA / TOTP / authenticator'"
+  },
+  {
+    "query_id": "Q-02",
+    "query": "Why did I get billed twice on my credit card this month?",
+    "expected_id": "KB-03",
+    "query_type": "synonym_gap",
+    "notes": "Uses 'billed twice' instead of 'duplicate subscription charges'"
+  },
+  {
+    "query_id": "Q-03",
+    "query": "Can I take a break for two months without losing my projects?",
+    "expected_id": "KB-05",
+    "query_type": "conceptual",
+    "notes": "Uses 'take a break' instead of 'temporarily suspending / pause'"
+  },
+  {
+    "query_id": "Q-04",
+    "query": "The page hangs at 80 percent when downloading a document on Mac browser",
+    "expected_id": "KB-07",
+    "query_type": "conceptual",
+    "notes": "Uses 'hangs / downloading / Mac browser' instead of 'frozen PDF exports in Safari'"
+  },
+  {
+    "query_id": "Q-05",
+    "query": "Our backend script keeps getting throttled because it sends too many calls",
+    "expected_id": "KB-08",
+    "query_type": "conceptual",
+    "notes": "Conceptually describes rate limiting without mentioning HTTP 429"
+  },
+  {
+    "query_id": "Q-06",
+    "query": "I want every trace of my personal information wiped from your servers",
+    "expected_id": "KB-10",
+    "query_type": "synonym_gap",
+    "notes": "Uses 'wiped' instead of 'GDPR erasure / permanent deletion'"
+  },
+  {
+    "query_id": "Q-07",
+    "query": "How do I let an outside freelancer view one folder without paying for a user?",
+    "expected_id": "KB-12",
+    "query_type": "synonym_gap",
+    "notes": "Uses 'outside freelancer' instead of 'external contractors / guest collaborator'"
+  },
+  {
+    "query_id": "Q-08",
+    "query": "My dashboard takes forever to render thousands of entries",
+    "expected_id": "KB-14",
+    "query_type": "conceptual",
+    "notes": "Describes slow rendering without mentioning 'latency' or 'pagination'"
+  },
+  {
+    "query_id": "Q-09",
+    "query": "Someone accidentally pushed our secret API key to GitHub, what do we do?",
+    "expected_id": "KB-18",
+    "query_type": "conceptual",
+    "notes": "Scenario-based query matching token revocation & rotation"
+  },
+  {
+    "query_id": "Q-10",
+    "query": "The delivery van says dropped off but nothing arrived at reception",
+    "expected_id": "KB-16",
+    "query_type": "synonym_gap",
+    "notes": "Uses 'delivery van / reception' instead of 'parcel / carrier / door'"
+  },
+  {
+    "query_id": "Q-11",
+    "query": "HTTP 429 Retry-After header backoff",
+    "expected_id": "KB-08",
+    "query_type": "exact_term",
+    "notes": "Exact technical token query where keyword search should also excel"
+  },
+  {
+    "query_id": "Q-12",
+    "query": "HMAC-SHA256 X-Signature webhook",
+    "expected_id": "KB-09",
+    "query_type": "exact_term",
+    "notes": "Exact cryptographic header/algorithm tokens"
+  }
+]
