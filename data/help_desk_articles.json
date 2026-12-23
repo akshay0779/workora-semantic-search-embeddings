@@ -1,0 +1,128 @@
+[
+  {
+    "id": "KB-01",
+    "title": "Recovering Access When Two-Factor Authentication Codes Fail",
+    "category": "Authentication & Security",
+    "tags": ["2fa", "mfa", "totp", "authenticator", "recovery-codes"],
+    "content": "If your authenticator app generates invalid one-time passcodes, verify your phone clock is synced to network time. You can also sign in using one of the ten single-use backup codes saved during enrollment or request an admin MFA reset."
+  },
+  {
+    "id": "KB-02",
+    "title": "Diagnosing SAML Single Sign-On Certificate Expiration",
+    "category": "Authentication & Security",
+    "tags": ["sso", "saml", "idp", "certificate", "lockout"],
+    "content": "Team-wide login failures with 'SAML Signature Invalid' typically happen after an Identity Provider rotates its X.509 signing certificate. Upload the updated IdP metadata XML in Admin > Security > SSO to restore access immediately."
+  },
+  {
+    "id": "KB-03",
+    "title": "Resolving Duplicate Subscription Charges and Issuing Refunds",
+    "category": "Billing & Payments",
+    "tags": ["billing", "duplicate-charge", "refund", "invoice"],
+    "content": "Double billing usually occurs when a user clicks Pay twice or retries after a 3DS timeout. Open Billing > Invoices, copy both invoice IDs, and submit a duplicate-charge refund; funds return within 3 to 5 business days."
+  },
+  {
+    "id": "KB-04",
+    "title": "Updating Card Details After Failed Renewal Payments",
+    "category": "Billing & Payments",
+    "tags": ["card", "expired", "payment-failed", "dunning"],
+    "content": "When an automatic renewal fails due to an expired credit card or insufficient funds, your workspace enters a 7-day grace period. Add a new payment method under Billing > Payment Methods to trigger an immediate retry."
+  },
+  {
+    "id": "KB-05",
+    "title": "Temporarily Suspending Your Plan During Extended Leave",
+    "category": "Billing & Payments",
+    "tags": ["pause", "hibernation", "sabbatical", "subscription"],
+    "content": "Instead of terminating your account, workspace owners can pause billing for up to 90 days. All projects, datasets, and permissions remain preserved in read-only storage until you resume."
+  },
+  {
+    "id": "KB-06",
+    "title": "Exporting Workspace Audit Logs and Invoices in CSV Format",
+    "category": "Data & Exports",
+    "tags": ["export", "csv", "audit-log", "accounting"],
+    "content": "Finance teams and compliance officers can download itemized billing histories or security audit trails as CSV files from Settings > Reports > Export."
+  },
+  {
+    "id": "KB-07",
+    "title": "Troubleshooting Frozen PDF Exports in Safari",
+    "category": "Troubleshooting",
+    "tags": ["safari", "pdf", "freeze", "browser-crash"],
+    "content": "Large canvas reports may stall at 80% during client-side PDF rendering on Safari due to WebKit memory limits. Enable server-side PDF rendering in Preferences or export from Chrome or Firefox."
+  },
+  {
+    "id": "KB-08",
+    "title": "Handling HTTP 429 API Throttling and Exponential Backoff",
+    "category": "Developer API",
+    "tags": ["429", "rate-limit", "throttle", "backoff", "api"],
+    "content": "Each workspace is limited to 120 API requests per minute. When your integration receives HTTP 429 Too Many Requests, read the Retry-After header and implement jittered exponential backoff."
+  },
+  {
+    "id": "KB-09",
+    "title": "Verifying Webhook Signatures Using HMAC-SHA256",
+    "category": "Developer API",
+    "tags": ["webhook", "hmac", "signature", "security"],
+    "content": "Every outbound webhook carries an X-Signature header computed over the raw request body using your endpoint secret. Compare digests with constant-time equality before parsing JSON."
+  },
+  {
+    "id": "KB-10",
+    "title": "Permanent Account Deletion and GDPR Data Erasure",
+    "category": "Privacy & Compliance",
+    "tags": ["gdpr", "erasure", "delete-account", "privacy"],
+    "content": "Under GDPR Article 17, verified account owners can request permanent removal of all personal profile data and uploaded artifacts. Erasure completes within 30 calendar days and cannot be undone."
+  },
+  {
+    "id": "KB-11",
+    "title": "Transferring Workspace Ownership to Another Teammate",
+    "category": "Team & Permissions",
+    "tags": ["owner", "transfer", "admin", "permissions"],
+    "content": "Only the current primary owner can promote an existing Administrator to Primary Owner under Team > Members. Ownership transfers take effect immediately without interrupting active sessions."
+  },
+  {
+    "id": "KB-12",
+    "title": "Inviting External Contractors Without Full Seat Licenses",
+    "category": "Team & Permissions",
+    "tags": ["guest", "contractor", "rbac", "permissions"],
+    "content": "Use Guest Collaborator roles to grant external partners access to a single project folder without exposing organization-wide boards or incurring full member seat fees."
+  },
+  {
+    "id": "KB-13",
+    "title": "Fixing Offline Mobile Sync Conflicts on Android and iOS",
+    "category": "Mobile App",
+    "tags": ["mobile", "offline", "sync", "conflict"],
+    "content": "Edits made while disconnected queue locally until connectivity returns. If two devices modify the same note offline, the mobile client saves both versions side by side for manual merge."
+  },
+  {
+    "id": "KB-14",
+    "title": "Reducing Table Load Latency With Server-Side Pagination",
+    "category": "Performance",
+    "tags": ["latency", "slow", "pagination", "tables"],
+    "content": "Dashboards displaying thousands of rows without page limits consume excessive browser RAM. Enable paginated queries (25 or 50 rows per page) in Table Settings to cut initial load times under 1 second."
+  },
+  {
+    "id": "KB-15",
+    "title": "Configuring Automated Daily Backups to Amazon S3",
+    "category": "Data & Exports",
+    "tags": ["backup", "s3", "snapshot", "disaster-recovery"],
+    "content": "Enterprise plans can stream encrypted nightly snapshots to a customer-owned S3 bucket by providing an IAM role ARN with write-only PutObject permissions."
+  },
+  {
+    "id": "KB-16",
+    "title": "Tracking Delayed Physical Shipments and Lost Parcels",
+    "category": "Hardware & Orders",
+    "tags": ["shipping", "parcel", "carrier", "lost-package"],
+    "content": "If carrier tracking remains stuck at 'Label Created' for more than 5 business days or marks a package delivered with nothing at your door, open a carrier trace within 30 days for a free replacement."
+  },
+  {
+    "id": "KB-17",
+    "title": "Enabling Dark Mode and Keyboard Navigation Shortcuts",
+    "category": "Accessibility & UI",
+    "tags": ["dark-mode", "theme", "shortcuts", "accessibility"],
+    "content": "Press Cmd+K (Mac) or Ctrl+K (Windows) to open the quick command palette, switch between Light and Dark themes, and jump across workspaces without using a mouse."
+  },
+  {
+    "id": "KB-18",
+    "title": "Rotating Compromised Personal Access Tokens",
+    "category": "Authentication & Security",
+    "tags": ["token", "api-key", "compromised", "revoke"],
+    "content": "If a developer credential is accidentally committed to a public repository, revoke it immediately in Developer Settings > Tokens and issue a scoped replacement."
+  }
+]
